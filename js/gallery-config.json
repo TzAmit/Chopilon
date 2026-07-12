@@ -1,5 +1,18 @@
 {
   "images": [
-    { "src": "images/gallery/dog1.jpg", "alt": "תספורת כלב" }
+    { "src": "images/gallery/dog1.jpg", "alt": "תספורת כלב 1" },
+    { "src": "images/gallery/dog2.jpg", "alt": "תספורת כלב 2" },
+    { "src": "images/gallery/dog3.jpg", "alt": "תספורת כלב 3" },
+    { "src": "images/gallery/dog4.jpg", "alt": "תספורת כלב 4" },
+    { "src": "images/gallery/dog5.jpg", "alt": "תספורת כלב 5" },
+    { "src": "images/gallery/dog6.jpg", "alt": "תספורת כלב 6" },
+    { "src": "images/gallery/dog7.jpg", "alt": "תספורת כלב 7" },
+    { "src": "images/gallery/dog8.jpg", "alt": "תספורת כלב 8" },
+    { "src": "images/gallery/dog9.jpg", "alt": "תספורת כלב 9" },
+    { "src": "images/gallery/dog10.jpg", "alt": "תספורת כלב 10" },
+    { "src": "images/gallery/dog11.jpg", "alt": "תספורת כלב 11" },
+    { "src": "images/gallery/dog12.jpg", "alt": "תספורת כלב 12" },
+    { "src": "images/gallery/dog13.jpg", "alt": "תספורת כלב 13" },
+    { "src": "images/gallery/dog14.jpg", "alt": "תספורת כלב 14" }
   ]
 }
