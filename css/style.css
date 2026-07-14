@@ -447,6 +447,57 @@ footer p {
   max-height: 85vh;
   border-radius: var(--radius-sm);
   object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Lightbox Navigation Arrows */
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  color: var(--color-white);
+  font-size: 2rem;
+  cursor: pointer;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: var(--transition);
+  z-index: 1001;
+}
+
+.lightbox-nav:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: var(--color-white);
+}
+
+.lightbox-prev {
+  right: 1.5rem;
+}
+
+.lightbox-next {
+  left: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .lightbox-nav {
+    width: 44px;
+    height: 44px;
+    font-size: 1.5rem;
+  }
+
+  .lightbox-prev {
+    right: 0.5rem;
+  }
+
+  .lightbox-next {
+    left: 0.5rem;
+  }
 }
 
 /* ===========================
