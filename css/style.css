@@ -408,16 +408,18 @@ footer p {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.9);
+  background: rgba(0, 0, 0, 0.92);
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 1000;
   padding: 2rem;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
 }
 
 .lightbox[hidden] {
-  display: none;
+  display: none !important;
 }
 
 .lightbox-close {
@@ -449,6 +451,9 @@ footer p {
   object-fit: contain;
   user-select: none;
   -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  touch-action: pan-x;
+  pointer-events: none;
 }
 
 /* Lightbox Navigation Arrows */
@@ -456,8 +461,8 @@ footer p {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(255, 255, 255, 0.15);
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.5);
   color: var(--color-white);
   font-size: 2rem;
   cursor: pointer;
@@ -469,10 +474,16 @@ footer p {
   border-radius: 50%;
   transition: var(--transition);
   z-index: 1001;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
 }
 
-.lightbox-nav:hover {
-  background: rgba(255, 255, 255, 0.3);
+.lightbox-nav:hover,
+.lightbox-nav:active {
+  background: rgba(255, 255, 255, 0.4);
   border-color: var(--color-white);
 }
 
@@ -484,11 +495,16 @@ footer p {
   left: 1.5rem;
 }
 
+.lightbox-close {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
 @media (max-width: 768px) {
   .lightbox-nav {
-    width: 44px;
-    height: 44px;
-    font-size: 1.5rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.6rem;
   }
 
   .lightbox-prev {
